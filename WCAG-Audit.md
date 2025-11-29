@@ -44,7 +44,7 @@ Hieronder focus states op header `<a href>`:
 
 De belangrijkste afbeeldingen op de homepagina hebben betekenisvolle beschrijvingen. Voorbeeld:
 
-<img src="./fotos/hoofdfoto.png" alt="Gebouw van de deelnemende hogeschool">
+`<img src="./fotos/hoofdfoto.png" alt="Gebouw van de deelnemende hogeschool">`
 
 
 Dit sluit aan bij WCAG 1.1.1: gebruikers die geen beeld kunnen zien begrijpen de inhoud alsnog.
@@ -152,7 +152,7 @@ WCAG 1.3.5 raad autocomplete-waarden aan. Hiermee kunnen browsers velden automat
 
 3. Focusvolgorde
 
-De focusvolgorde is logisch: naam → e-mail → bericht → verzendknop.
+De focusvolgorde is logisch: naam > e-mail > bericht > verzendknop.
 
 
 Conclusie van de WCAG-Wiki
