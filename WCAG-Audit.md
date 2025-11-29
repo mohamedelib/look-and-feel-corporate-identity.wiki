@@ -58,7 +58,7 @@ Betere variant:
 
 <a href="ad-dag.html">Lees meer over de Landelijke Ad-dag</a>
 
-📘 WCAG-Wiki — Over ons
+Over ons
 Doel van deze pagina
 
 Hier laat het platform zien wie erbij betrokken zijn en hoe de organisatie eruitziet. 
@@ -75,7 +75,7 @@ Relevante WCAG-principes:
 
 Wat is gecontroleerd:
 
-Kophiërarchie
+Koppenhiërarchie
 
 Alt-teksten bij portretten
 
@@ -105,41 +105,33 @@ WCAG 3.1.1 vereist dit zodat screenreaders de juiste uitspraak gebruiken.
 
 4. Navigatie en focus
 
-De navigatie is identiek aan andere pagina’s. De bediening via het toetsenbord werkt, maar ook hier ontbreekt een duidelijke visuele focus. Dat is verplicht onder WCAG 2.4.7.
+De navigatie is hetzelfde als die van andere pagina’s.
 
-Aanbevolen fix:
 
-:focus {
-  outline: 2px solid #000;
-  outline-offset: 4px;
-}
-
-📘 WCAG-Wiki — Contactpagina
+Contactpagina
 Doel van deze pagina
 
-Bezoekers kunnen via deze pagina een vraag stellen of feedback geven. Het formulier moet daarom 100% toegankelijk zijn.
+Bezoekers kunnen via deze pagina een vraag stellen of feedback geven. Het formulier moet daarom toegankelijk zijn.
 
-Relevante WCAG-principes
+Relevante WCAG-principes:
 
-Waarneembaar: Labels en velden moeten helder zichtbaar zijn.
+* Waarneembaar: Labels en velden moeten helder zichtbaar zijn.
 
-Bedienbaar: De gebruiker moet elk veld kunnen bereiken via het toetsenbord.
+* Bedienbaar: De gebruiker moet elk veld kunnen bereiken via het toetsenbord.
 
-Begrijpelijk: Labels moeten duidelijk zijn en foutmeldingen moeten helder aangeven wat misgaat.
+* Begrijpelijk: Labels moeten duidelijk zijn en foutmeldingen moeten helder aangeven wat misgaat.
 
-Robuust: Formulierelementen moeten correct gecodeerd zijn.
 
-Wat is gecontroleerd
+Wat is gecontroleerd:
 
-Labels bij invoervelden
+* Labels bij invoervelden
 
-Autocomplete
+* Autocomplete
 
-Focusvolgorde
+* Focusvolgorde
 
-Knop-toegankelijkheid
+* Knop-toegankelijkheid
 
-Error-handling
 
 Bevindingen
 1. Labels en velden
@@ -156,38 +148,24 @@ Oplossing:
 
 2. Autocomplete
 
-WCAG 1.3.5 beveelt gestandaardiseerde autocomplete-waarden aan. Hiermee kunnen browsers en hulpmiddelen velden automatisch invullen.
+WCAG 1.3.5 raad autocomplete-waarden aan. Hiermee kunnen browsers velden automatisch invullen.
 
 3. Focusvolgorde
 
 De focusvolgorde is logisch: naam → e-mail → bericht → verzendknop.
-Maar zonder zichtbare focus is onduidelijk waar iemand staat. Dit is in strijd met WCAG 2.4.7.
-
-4. Foutmeldingen
-
-Er is geen toegankelijke foutmelding wanneer een gebruiker bijvoorbeeld een verkeerd e-mailadres invult. WCAG 3.3.1 en 3.3.3 vereisen duidelijke fouten.
-
-Aanbevolen aanpak:
-
-<p id="email-error" class="error" aria-live="polite"></p>
 
 
-En in JavaScript:
+Conclusie van de WCAG-Wiki
 
-if (!email.validity.valid) {
-  errorBox.textContent = "Vul een geldig e-mailadres in.";
-}
+De site scoort goed op structuur 
 
-📘 Conclusie van de WCAG-Wiki
+De grootste verbeterpunten zijn:
 
-De site scoort goed op structuur, semantiek en taalgebruik. De grootste winst zit in:
 
-zichtbare focus-stijlen
+* skiplink toevoegen
 
-skiplink toevoegen
+* formuliervelden verbeteren
 
-formuliervelden verbeteren
+* linkteksten specifieker maken
 
-linkteksten specifieker maken
-
-Door deze punten aan te pakken, beweeg je richting volledige conformiteit met WCAG 2.2 niveau AA.
+Met deze aanpassingen komt mijn site dicht bij WCAG 2.2 niveau AA.
